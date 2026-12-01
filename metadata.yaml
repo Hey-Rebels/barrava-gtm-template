@@ -1,4 +1,5 @@
 homepage: "https://www.barrava.com"
 documentation: "https://github.com/Hey-Rebels/barrava-gtm-template#readme"
-# Add the tested public repository commit when publishing the first Gallery release.
-versions: []
+versions:
+  - sha: 0abd0e52bddca393eafd60c1cc0e0858417216c9
+    changeNotes: Initial Web tag for installing the published Barrava toolbar.
