@@ -1,5 +1,7 @@
 homepage: "https://www.barrava.com"
 documentation: "https://github.com/Hey-Rebels/barrava-gtm-template#readme"
 versions:
+  - sha: c6eac148fb1be67ad65609f3fc923983aa330232
+    changeNotes: Exported from Google Tag Manager for Community Template Gallery submission.
   - sha: 0abd0e52bddca393eafd60c1cc0e0858417216c9
     changeNotes: Initial Web tag for installing the published Barrava toolbar.
